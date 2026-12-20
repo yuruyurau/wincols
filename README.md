@@ -5,7 +5,7 @@ A Windows CLI tool that estimates terminal column count from the foreground wind
 ## Build
 
 ```bash
-go build -o wincols.exe
+go build -trimpath -ldflags="-s -w" -o wincols.exe
 ```
 
 ## Usage
